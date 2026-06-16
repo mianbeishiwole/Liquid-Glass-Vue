@@ -11,7 +11,7 @@
 
 ## 预览
 
-<video src="https://github.com/mianbeishiwole/Liquid-Glass-Vue/raw/main/preview.mp4" controls width="100%"></video>
+<video src="https://github.com/user-attachments/assets/bcf40b28-4f6b-4fee-a262-b0751e70cb62" controls width="100%"></video>
 
 ---
 
