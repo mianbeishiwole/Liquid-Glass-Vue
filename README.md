@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Components-30+-ff6b9d" />
 </p>
 
+## 预览
+
+<video src="./preview.mp4" controls width="100%"></video>
+
 ---
 
 ## 为什么选择 Liquid Glass？
